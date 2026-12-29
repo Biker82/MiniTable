@@ -33,6 +33,8 @@ Als eigenständige Datei speichert MiniTable die Tabellen nur im Browser (`local
 
 ## Herkunft und Lizenz
 
+© 2026 Biker82 für die eigenen Änderungen und neuen Teile von MiniTable: Oberfläche, deutsche Formelschreibweise, Speicherung und Dateiformate.
+
 Der Rechenkern ist eine geänderte und stark gekürzte Fassung von Teilen aus [SocialCalc](https://github.com/audreyt/socialcalc) 2.3.0, das auch [EtherCalc](https://github.com/audreyt/ethercalc) verwendet. © Socialtext, Inc. und Software Garden, Inc. Die vollständigen Hinweise und die Liste der Änderungen stehen am Anfang von `index.html`.
 
 Lizenz: [Artistic License 2.0](LICENSE), ohne Gewährleistung.
