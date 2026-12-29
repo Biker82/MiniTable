@@ -20,7 +20,7 @@ Eine Tabelle hat höchstens 300 Zeilen und 26 Spalten (A bis Z).
 
 ## Wo die Daten liegen
 
-Als eigenständige Datei speichert MiniTable die Tabellen nur im Browser (`localStorage`) auf dem jeweiligen Gerät. Als Claude-Artefakt gleicht die App sie zusätzlich mit dem Claude-Konto ab. Die Schriften Inter und Outfit werden von Google Fonts geladen, ohne Internet erscheint eine Systemschrift.
+Als eigenständige Datei speichert MiniTable die Tabellen nur im Browser (`localStorage`) auf dem jeweiligen Gerät. Als Claude-Artefakt gleicht die App sie zusätzlich mit dem Claude-Konto ab. Die Schriften Inter und Outfit sind in `index.html` eingebettet, es wird nichts von Google geladen. Sie enthalten lateinische Zeichen, für andere Schriften wie Griechisch oder Kyrillisch erscheint eine Systemschrift.
 
 ## Aufbau von `index.html`
 
@@ -36,3 +36,5 @@ Als eigenständige Datei speichert MiniTable die Tabellen nur im Browser (`local
 Der Rechenkern ist eine geänderte und stark gekürzte Fassung von Teilen aus [SocialCalc](https://github.com/audreyt/socialcalc) 2.3.0, das auch [EtherCalc](https://github.com/audreyt/ethercalc) verwendet. © Socialtext, Inc. und Software Garden, Inc. Die vollständigen Hinweise und die Liste der Änderungen stehen am Anfang von `index.html`.
 
 Lizenz: [Artistic License 2.0](LICENSE), ohne Gewährleistung.
+
+Die eingebetteten Schriften [Inter](https://github.com/rsms/inter) und [Outfit](https://github.com/Outfitio/Outfit-Fonts) stehen unter der [SIL Open Font License 1.1](OFL.txt).
